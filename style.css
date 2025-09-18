@@ -1,0 +1,70 @@
+  body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+    .atm-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+      max-width: 420px;
+      width: 100%;
+      animation: fadeIn 0.8s ease;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 10px;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 26px;
+      font-weight: bold;
+    }
+    .entered {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background: #2575fc;
+      color: #fff;
+    }
+    tr:nth-child(even) {
+      background: #f2f6ff;
+    }
+    tr:nth-child(odd) {
+      background: #eaf0ff;
+    }
+    tr:hover {
+      background: #d8e6ff;
+      transform: scale(1.02);
+      transition: 0.2s ease-in-out;
+    }
+    .error {
+      text-align: center;
+      color: #b00020;
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
